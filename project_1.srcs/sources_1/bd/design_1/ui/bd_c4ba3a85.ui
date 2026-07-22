@@ -1,0 +1,356 @@
+{
+   "ActiveEmotionalView":"Addressing View",
+   "Addressing View_ExpandedHierarchyInLayout":"",
+   "Addressing View_Layers":"/rf_converter/clk_300m:false|/rf_converter/ADDA_s_axi_aresetn:false|/rf_converter/Net1:false|/rf_converter/clk_100m:false|/rf_converter/usp_rf_data_converter_0_irq:false|",
+   "Addressing View_Layout":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port s_axi -pg 1 -lvl 0 -x 0 -y 60 -defaultsOSRD
+preplace port m00_axis_0_0 -pg 1 -lvl 2 -x 240 -y 60 -defaultsOSRD
+preplace port m01_axis_0_0 -pg 1 -lvl 2 -x 240 -y 80 -defaultsOSRD
+preplace port m02_axis_0_0 -pg 1 -lvl 2 -x 240 -y 100 -defaultsOSRD
+preplace port m03_axis_0_0 -pg 1 -lvl 2 -x 240 -y 120 -defaultsOSRD
+preplace port m10_axis_0_0 -pg 1 -lvl 2 -x 240 -y 150 -defaultsOSRD
+preplace port m11_axis_0_0 -pg 1 -lvl 2 -x 240 -y 180 -defaultsOSRD
+preplace port m12_axis_0_0 -pg 1 -lvl 2 -x 240 -y 210 -defaultsOSRD
+preplace port m13_axis_0_0 -pg 1 -lvl 2 -x 240 -y 240 -defaultsOSRD
+preplace port m20_axis_0_0 -pg 1 -lvl 2 -x 240 -y 270 -defaultsOSRD
+preplace port m21_axis_0_0 -pg 1 -lvl 2 -x 240 -y 300 -defaultsOSRD
+preplace port m22_axis_0_0 -pg 1 -lvl 2 -x 240 -y 330 -defaultsOSRD
+preplace port m23_axis_0_0 -pg 1 -lvl 2 -x 240 -y 360 -defaultsOSRD
+preplace port m30_axis_0_0 -pg 1 -lvl 2 -x 240 -y 390 -defaultsOSRD
+preplace port m31_axis_0_0 -pg 1 -lvl 2 -x 240 -y 420 -defaultsOSRD
+preplace port m32_axis_0_0 -pg 1 -lvl 2 -x 240 -y 450 -defaultsOSRD
+preplace port m33_axis_0_0 -pg 1 -lvl 2 -x 240 -y 480 -defaultsOSRD
+preplace port s00_axis_0_0 -pg 1 -lvl 0 -x 0 -y 80 -defaultsOSRD
+preplace port s02_axis_0_0 -pg 1 -lvl 0 -x 0 -y 100 -defaultsOSRD
+preplace port s10_axis_0_0 -pg 1 -lvl 0 -x 0 -y 120 -defaultsOSRD
+preplace port s12_axis_0_0 -pg 1 -lvl 0 -x 0 -y 150 -defaultsOSRD
+preplace port s20_axis_0_0 -pg 1 -lvl 0 -x 0 -y 180 -defaultsOSRD
+preplace port s22_axis_0_0 -pg 1 -lvl 0 -x 0 -y 210 -defaultsOSRD
+preplace port s30_axis_0_0 -pg 1 -lvl 0 -x 0 -y 240 -defaultsOSRD
+preplace port s32_axis_0_0 -pg 1 -lvl 0 -x 0 -y 270 -defaultsOSRD
+preplace port adc0_clk_0_0 -pg 1 -lvl 0 -x 0 -y 300 -defaultsOSRD
+preplace port adc1_clk_0_0 -pg 1 -lvl 0 -x 0 -y 330 -defaultsOSRD
+preplace port adc2_clk_0_0 -pg 1 -lvl 0 -x 0 -y 360 -defaultsOSRD
+preplace port adc3_clk_0_0 -pg 1 -lvl 0 -x 0 -y 390 -defaultsOSRD
+preplace port dac0_clk_0_0 -pg 1 -lvl 0 -x 0 -y 420 -defaultsOSRD
+preplace port dac2_clk_0_0 -pg 1 -lvl 0 -x 0 -y 450 -defaultsOSRD
+preplace port vin0_01_0_0 -pg 1 -lvl 0 -x 0 -y 480 -defaultsOSRD
+preplace port vin0_23_0_0 -pg 1 -lvl 0 -x 0 -y 510 -defaultsOSRD
+preplace port vin1_01_0_0 -pg 1 -lvl 0 -x 0 -y 540 -defaultsOSRD
+preplace port vin1_23_0_0 -pg 1 -lvl 0 -x 0 -y 570 -defaultsOSRD
+preplace port vin2_01_0_0 -pg 1 -lvl 0 -x 0 -y 600 -defaultsOSRD
+preplace port vin2_23_0_0 -pg 1 -lvl 0 -x 0 -y 630 -defaultsOSRD
+preplace port vin3_01_0_0 -pg 1 -lvl 0 -x 0 -y 660 -defaultsOSRD
+preplace port vin3_23_0_0 -pg 1 -lvl 0 -x 0 -y 680 -defaultsOSRD
+preplace port vout00_0_0 -pg 1 -lvl 2 -x 240 -y 510 -defaultsOSRD
+preplace port vout02_0_0 -pg 1 -lvl 2 -x 240 -y 540 -defaultsOSRD
+preplace port vout10_0_0 -pg 1 -lvl 2 -x 240 -y 570 -defaultsOSRD
+preplace port vout12_0_0 -pg 1 -lvl 2 -x 240 -y 600 -defaultsOSRD
+preplace port vout20_0_0 -pg 1 -lvl 2 -x 240 -y 630 -defaultsOSRD
+preplace port vout22_0_0 -pg 1 -lvl 2 -x 240 -y 660 -defaultsOSRD
+preplace port vout30_0_0 -pg 1 -lvl 2 -x 240 -y 680 -defaultsOSRD
+preplace port vout32_0_0 -pg 1 -lvl 2 -x 240 -y 700 -defaultsOSRD
+preplace port sysref_in_0_0 -pg 1 -lvl 0 -x 0 -y 700 -defaultsOSRD
+preplace port port-id_user_sysref_adc_0_0 -pg 1 -lvl 0 -x 0 -y 20 -defaultsOSRD
+preplace port port-id_user_sysref_dac_0_0 -pg 1 -lvl 0 -x 0 -y 40 -defaultsOSRD
+preplace inst usp_rf_data_converter_0 -pg 1 -lvl 1 -x 120 -y 380 -defaultsOSRD -resize 144 724
+preplace netloc ADDA_s_axi_aresetn 1 0 1 NJ 550n
+preplace netloc Net1 1 0 1 -220 610n
+preplace netloc clk_100m 1 0 1 NJ 530n
+preplace netloc clk_300m 1 0 1 -230 630n
+preplace netloc usp_rf_data_converter_0_irq 1 1 1 NJ 800n
+preplace netloc ADDA_m00_axis_0 1 1 1 NJ 60
+preplace netloc ADDA_m01_axis_0 1 1 1 NJ 80
+preplace netloc ADDA_m02_axis_0 1 1 1 NJ 100
+preplace netloc ADDA_m03_axis_0 1 1 1 NJ 120
+preplace netloc ADDA_m10_axis_0 1 1 1 NJ 150
+preplace netloc ADDA_m11_axis_0 1 1 1 NJ 180
+preplace netloc ADDA_m12_axis_0 1 1 1 NJ 210
+preplace netloc ADDA_m13_axis_0 1 1 1 NJ 240
+preplace netloc ADDA_m20_axis_0 1 1 1 NJ 270
+preplace netloc ADDA_m21_axis_0 1 1 1 NJ 300
+preplace netloc ADDA_m22_axis_0 1 1 1 NJ 330
+preplace netloc ADDA_m23_axis_0 1 1 1 NJ 360
+preplace netloc ADDA_m30_axis_0 1 1 1 NJ 390
+preplace netloc ADDA_m31_axis_0 1 1 1 NJ 420
+preplace netloc ADDA_m32_axis_0 1 1 1 NJ 450
+preplace netloc ADDA_m33_axis_0 1 1 1 NJ 480
+preplace netloc ADDA_vout00_0 1 1 1 NJ 510
+preplace netloc ADDA_vout02_0 1 1 1 NJ 540
+preplace netloc ADDA_vout10_0 1 1 1 NJ 570
+preplace netloc ADDA_vout12_0 1 1 1 NJ 600
+preplace netloc ADDA_vout20_0 1 1 1 NJ 630
+preplace netloc ADDA_vout22_0 1 1 1 NJ 660
+preplace netloc ADDA_vout30_0 1 1 1 NJ 680
+preplace netloc ADDA_vout32_0 1 1 1 NJ 700
+preplace netloc adc0_clk_0_0_1 1 0 1 NJ 300
+preplace netloc adc1_clk_0_0_1 1 0 1 NJ 330
+preplace netloc adc2_clk_0_0_1 1 0 1 NJ 360
+preplace netloc adc3_clk_0_0_1 1 0 1 NJ 390
+preplace netloc axi_interconnect_0_M05_AXI 1 0 1 NJ 60
+preplace netloc dac0_clk_0_0_1 1 0 1 NJ 420
+preplace netloc dac2_clk_0_0_1 1 0 1 NJ 450
+preplace netloc s00_axis_0_0_1 1 0 1 NJ 80
+preplace netloc s02_axis_0_0_1 1 0 1 NJ 100
+preplace netloc s10_axis_0_0_1 1 0 1 NJ 120
+preplace netloc s12_axis_0_0_1 1 0 1 NJ 150
+preplace netloc s20_axis_0_0_1 1 0 1 NJ 180
+preplace netloc s22_axis_0_0_1 1 0 1 NJ 210
+preplace netloc s30_axis_0_0_1 1 0 1 NJ 240
+preplace netloc s32_axis_0_0_1 1 0 1 NJ 270
+preplace netloc sysref_in_0_0_1 1 0 1 NJ 700
+preplace netloc vin0_01_0_0_1 1 0 1 NJ 480
+preplace netloc vin0_23_0_0_1 1 0 1 NJ 510
+preplace netloc vin1_01_0_0_1 1 0 1 NJ 540
+preplace netloc vin1_23_0_0_1 1 0 1 NJ 570
+preplace netloc vin2_01_0_0_1 1 0 1 NJ 600
+preplace netloc vin2_23_0_0_1 1 0 1 NJ 630
+preplace netloc vin3_01_0_0_1 1 0 1 NJ 660
+preplace netloc vin3_23_0_0_1 1 0 1 NJ 680
+levelinfo -pg 1 0 120 240
+pagesize -pg 1 -db -bbox -sgen -190 0 390 760
+",
+   "Addressing View_ScaleFactor":"0.621053",
+   "Addressing View_TopLeft":"-868,-26",
+   "Color Coded_ExpandedHierarchyInLayout":"",
+   "Color Coded_Layout":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port s_axi -pg 1 -lvl 0 -x -250 -y 50 -defaultsOSRD
+preplace port m00_axis_0_0 -pg 1 -lvl 2 -x 320 -y 160 -defaultsOSRD
+preplace port m01_axis_0_0 -pg 1 -lvl 2 -x 320 -y 180 -defaultsOSRD
+preplace port m02_axis_0_0 -pg 1 -lvl 2 -x 320 -y 200 -defaultsOSRD
+preplace port m03_axis_0_0 -pg 1 -lvl 2 -x 320 -y 220 -defaultsOSRD
+preplace port m10_axis_0_0 -pg 1 -lvl 2 -x 320 -y 240 -defaultsOSRD
+preplace port m11_axis_0_0 -pg 1 -lvl 2 -x 320 -y 260 -defaultsOSRD
+preplace port m12_axis_0_0 -pg 1 -lvl 2 -x 320 -y 280 -defaultsOSRD
+preplace port m13_axis_0_0 -pg 1 -lvl 2 -x 320 -y 300 -defaultsOSRD
+preplace port m20_axis_0_0 -pg 1 -lvl 2 -x 320 -y 320 -defaultsOSRD
+preplace port m21_axis_0_0 -pg 1 -lvl 2 -x 320 -y 340 -defaultsOSRD
+preplace port m22_axis_0_0 -pg 1 -lvl 2 -x 320 -y 360 -defaultsOSRD
+preplace port m23_axis_0_0 -pg 1 -lvl 2 -x 320 -y 380 -defaultsOSRD
+preplace port m30_axis_0_0 -pg 1 -lvl 2 -x 320 -y 400 -defaultsOSRD
+preplace port m31_axis_0_0 -pg 1 -lvl 2 -x 320 -y 420 -defaultsOSRD
+preplace port m32_axis_0_0 -pg 1 -lvl 2 -x 320 -y 440 -defaultsOSRD
+preplace port m33_axis_0_0 -pg 1 -lvl 2 -x 320 -y 460 -defaultsOSRD
+preplace port s00_axis_0_0 -pg 1 -lvl 0 -x -250 -y 70 -defaultsOSRD
+preplace port s02_axis_0_0 -pg 1 -lvl 0 -x -250 -y 90 -defaultsOSRD
+preplace port s10_axis_0_0 -pg 1 -lvl 0 -x -250 -y 110 -defaultsOSRD
+preplace port s12_axis_0_0 -pg 1 -lvl 0 -x -250 -y 130 -defaultsOSRD
+preplace port s20_axis_0_0 -pg 1 -lvl 0 -x -250 -y 150 -defaultsOSRD
+preplace port s22_axis_0_0 -pg 1 -lvl 0 -x -250 -y 170 -defaultsOSRD
+preplace port s30_axis_0_0 -pg 1 -lvl 0 -x -250 -y 190 -defaultsOSRD
+preplace port s32_axis_0_0 -pg 1 -lvl 0 -x -250 -y 210 -defaultsOSRD
+preplace port adc0_clk_0_0 -pg 1 -lvl 0 -x -250 -y 230 -defaultsOSRD
+preplace port adc1_clk_0_0 -pg 1 -lvl 0 -x -250 -y 250 -defaultsOSRD
+preplace port adc2_clk_0_0 -pg 1 -lvl 0 -x -250 -y 270 -defaultsOSRD
+preplace port adc3_clk_0_0 -pg 1 -lvl 0 -x -250 -y 290 -defaultsOSRD
+preplace port dac0_clk_0_0 -pg 1 -lvl 0 -x -250 -y 310 -defaultsOSRD
+preplace port dac2_clk_0_0 -pg 1 -lvl 0 -x -250 -y 330 -defaultsOSRD
+preplace port vin0_01_0_0 -pg 1 -lvl 0 -x -250 -y 350 -defaultsOSRD
+preplace port vin0_23_0_0 -pg 1 -lvl 0 -x -250 -y 370 -defaultsOSRD
+preplace port vin1_01_0_0 -pg 1 -lvl 0 -x -250 -y 390 -defaultsOSRD
+preplace port vin1_23_0_0 -pg 1 -lvl 0 -x -250 -y 410 -defaultsOSRD
+preplace port vin2_01_0_0 -pg 1 -lvl 0 -x -250 -y 430 -defaultsOSRD
+preplace port vin2_23_0_0 -pg 1 -lvl 0 -x -250 -y 450 -defaultsOSRD
+preplace port vin3_01_0_0 -pg 1 -lvl 0 -x -250 -y 470 -defaultsOSRD
+preplace port vin3_23_0_0 -pg 1 -lvl 0 -x -250 -y 490 -defaultsOSRD
+preplace port vout00_0_0 -pg 1 -lvl 2 -x 320 -y 480 -defaultsOSRD
+preplace port vout02_0_0 -pg 1 -lvl 2 -x 320 -y 500 -defaultsOSRD
+preplace port vout10_0_0 -pg 1 -lvl 2 -x 320 -y 520 -defaultsOSRD
+preplace port vout12_0_0 -pg 1 -lvl 2 -x 320 -y 540 -defaultsOSRD
+preplace port vout20_0_0 -pg 1 -lvl 2 -x 320 -y 560 -defaultsOSRD
+preplace port vout22_0_0 -pg 1 -lvl 2 -x 320 -y 580 -defaultsOSRD
+preplace port vout30_0_0 -pg 1 -lvl 2 -x 320 -y 600 -defaultsOSRD
+preplace port vout32_0_0 -pg 1 -lvl 2 -x 320 -y 620 -defaultsOSRD
+preplace port sysref_in_0_0 -pg 1 -lvl 0 -x -250 -y 510 -defaultsOSRD
+preplace port port-id_clk_100m -pg 1 -lvl 0 -x -250 -y 530 -defaultsOSRD
+preplace port port-id_s_axi_aresetn -pg 1 -lvl 0 -x -250 -y 550 -defaultsOSRD
+preplace port port-id_irq -pg 1 -lvl 2 -x 320 -y 800 -defaultsOSRD
+preplace port port-id_user_sysref_adc_0_0 -pg 1 -lvl 0 -x -250 -y 570 -defaultsOSRD
+preplace port port-id_user_sysref_dac_0_0 -pg 1 -lvl 0 -x -250 -y 590 -defaultsOSRD
+preplace port port-id_s3_axis_aresetn -pg 1 -lvl 0 -x -250 -y 610 -defaultsOSRD
+preplace port port-id_clk_300m -pg 1 -lvl 0 -x -250 -y 630 -defaultsOSRD
+preplace inst usp_rf_data_converter_0 -pg 1 -lvl 1 -x 160 -y 480 -defaultsOSRD
+preplace netloc ADDA_s_axi_aresetn 1 0 1 NJ 550
+preplace netloc Net1 1 0 1 -220 610n
+preplace netloc clk_100m 1 0 1 NJ 530
+preplace netloc clk_300m 1 0 1 -230 630n
+preplace netloc usp_rf_data_converter_0_irq 1 1 1 NJ 800
+preplace netloc ADDA_m00_axis_0 1 1 1 NJ 160
+preplace netloc ADDA_m01_axis_0 1 1 1 NJ 180
+preplace netloc ADDA_m02_axis_0 1 1 1 NJ 200
+preplace netloc ADDA_m03_axis_0 1 1 1 NJ 220
+preplace netloc ADDA_m10_axis_0 1 1 1 NJ 240
+preplace netloc ADDA_m11_axis_0 1 1 1 NJ 260
+preplace netloc ADDA_m12_axis_0 1 1 1 NJ 280
+preplace netloc ADDA_m13_axis_0 1 1 1 NJ 300
+preplace netloc ADDA_m20_axis_0 1 1 1 NJ 320
+preplace netloc ADDA_m21_axis_0 1 1 1 NJ 340
+preplace netloc ADDA_m22_axis_0 1 1 1 NJ 360
+preplace netloc ADDA_m23_axis_0 1 1 1 NJ 380
+preplace netloc ADDA_m30_axis_0 1 1 1 NJ 400
+preplace netloc ADDA_m31_axis_0 1 1 1 NJ 420
+preplace netloc ADDA_m32_axis_0 1 1 1 NJ 440
+preplace netloc ADDA_m33_axis_0 1 1 1 NJ 460
+preplace netloc ADDA_vout00_0 1 1 1 NJ 480
+preplace netloc ADDA_vout02_0 1 1 1 NJ 500
+preplace netloc ADDA_vout10_0 1 1 1 NJ 520
+preplace netloc ADDA_vout12_0 1 1 1 NJ 540
+preplace netloc ADDA_vout20_0 1 1 1 NJ 560
+preplace netloc ADDA_vout22_0 1 1 1 NJ 580
+preplace netloc ADDA_vout30_0 1 1 1 NJ 600
+preplace netloc ADDA_vout32_0 1 1 1 NJ 620
+preplace netloc adc0_clk_0_0_1 1 0 1 NJ 230
+preplace netloc adc1_clk_0_0_1 1 0 1 NJ 250
+preplace netloc adc2_clk_0_0_1 1 0 1 NJ 270
+preplace netloc adc3_clk_0_0_1 1 0 1 NJ 290
+preplace netloc axi_interconnect_0_M05_AXI 1 0 1 NJ 50
+preplace netloc dac0_clk_0_0_1 1 0 1 NJ 310
+preplace netloc dac2_clk_0_0_1 1 0 1 NJ 330
+preplace netloc s00_axis_0_0_1 1 0 1 NJ 70
+preplace netloc s02_axis_0_0_1 1 0 1 NJ 90
+preplace netloc s10_axis_0_0_1 1 0 1 NJ 110
+preplace netloc s12_axis_0_0_1 1 0 1 NJ 130
+preplace netloc s20_axis_0_0_1 1 0 1 NJ 150
+preplace netloc s22_axis_0_0_1 1 0 1 NJ 170
+preplace netloc s30_axis_0_0_1 1 0 1 NJ 190
+preplace netloc s32_axis_0_0_1 1 0 1 NJ 210
+preplace netloc sysref_in_0_0_1 1 0 1 NJ 510
+preplace netloc vin0_01_0_0_1 1 0 1 NJ 350
+preplace netloc vin0_23_0_0_1 1 0 1 NJ 370
+preplace netloc vin1_01_0_0_1 1 0 1 NJ 390
+preplace netloc vin1_23_0_0_1 1 0 1 NJ 410
+preplace netloc vin2_01_0_0_1 1 0 1 NJ 430
+preplace netloc vin2_23_0_0_1 1 0 1 NJ 450
+preplace netloc vin3_01_0_0_1 1 0 1 NJ 470
+preplace netloc vin3_23_0_0_1 1 0 1 NJ 490
+levelinfo -pg 1 -250 160 320
+pagesize -pg 1 -db -bbox -sgen -440 -10 460 970
+",
+   "Color Coded_ScaleFactor":"3.07787",
+   "Color Coded_TopLeft":"-85,487",
+   "Default View_ScaleFactor":"0.441942",
+   "Default View_TopLeft":"-604,-351",
+   "Display-PortTypeClock":"false",
+   "Display-PortTypeInterrupt":"false",
+   "Display-PortTypeOthers":"false",
+   "Display-PortTypeReset":"false",
+   "ExpandedHierarchyInLayout":"",
+   "HideNet":"/rf_converter/clk_300m|/rf_converter/ADDA_s_axi_aresetn|/rf_converter/Net1|/rf_converter/clk_100m|/rf_converter/usp_rf_data_converter_0_irq|",
+   "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port s_axi -pg 1 -lvl 0 -x -250 -y 50 -defaultsOSRD
+preplace port m00_axis_0_0 -pg 1 -lvl 2 -x 320 -y 160 -defaultsOSRD
+preplace port m01_axis_0_0 -pg 1 -lvl 2 -x 320 -y 180 -defaultsOSRD
+preplace port m02_axis_0_0 -pg 1 -lvl 2 -x 320 -y 200 -defaultsOSRD
+preplace port m03_axis_0_0 -pg 1 -lvl 2 -x 320 -y 220 -defaultsOSRD
+preplace port m10_axis_0_0 -pg 1 -lvl 2 -x 320 -y 240 -defaultsOSRD
+preplace port m11_axis_0_0 -pg 1 -lvl 2 -x 320 -y 260 -defaultsOSRD
+preplace port m12_axis_0_0 -pg 1 -lvl 2 -x 320 -y 280 -defaultsOSRD
+preplace port m13_axis_0_0 -pg 1 -lvl 2 -x 320 -y 300 -defaultsOSRD
+preplace port m20_axis_0_0 -pg 1 -lvl 2 -x 320 -y 320 -defaultsOSRD
+preplace port m21_axis_0_0 -pg 1 -lvl 2 -x 320 -y 340 -defaultsOSRD
+preplace port m22_axis_0_0 -pg 1 -lvl 2 -x 320 -y 360 -defaultsOSRD
+preplace port m23_axis_0_0 -pg 1 -lvl 2 -x 320 -y 380 -defaultsOSRD
+preplace port m30_axis_0_0 -pg 1 -lvl 2 -x 320 -y 400 -defaultsOSRD
+preplace port m31_axis_0_0 -pg 1 -lvl 2 -x 320 -y 420 -defaultsOSRD
+preplace port m32_axis_0_0 -pg 1 -lvl 2 -x 320 -y 440 -defaultsOSRD
+preplace port m33_axis_0_0 -pg 1 -lvl 2 -x 320 -y 460 -defaultsOSRD
+preplace port s00_axis_0_0 -pg 1 -lvl 0 -x -250 -y 70 -defaultsOSRD
+preplace port s02_axis_0_0 -pg 1 -lvl 0 -x -250 -y 90 -defaultsOSRD
+preplace port s10_axis_0_0 -pg 1 -lvl 0 -x -250 -y 110 -defaultsOSRD
+preplace port s12_axis_0_0 -pg 1 -lvl 0 -x -250 -y 130 -defaultsOSRD
+preplace port s20_axis_0_0 -pg 1 -lvl 0 -x -250 -y 150 -defaultsOSRD
+preplace port s22_axis_0_0 -pg 1 -lvl 0 -x -250 -y 170 -defaultsOSRD
+preplace port s30_axis_0_0 -pg 1 -lvl 0 -x -250 -y 190 -defaultsOSRD
+preplace port s32_axis_0_0 -pg 1 -lvl 0 -x -250 -y 210 -defaultsOSRD
+preplace port adc0_clk_0_0 -pg 1 -lvl 0 -x -250 -y 230 -defaultsOSRD
+preplace port adc1_clk_0_0 -pg 1 -lvl 0 -x -250 -y 250 -defaultsOSRD
+preplace port adc2_clk_0_0 -pg 1 -lvl 0 -x -250 -y 270 -defaultsOSRD
+preplace port adc3_clk_0_0 -pg 1 -lvl 0 -x -250 -y 290 -defaultsOSRD
+preplace port dac0_clk_0_0 -pg 1 -lvl 0 -x -250 -y 310 -defaultsOSRD
+preplace port dac2_clk_0_0 -pg 1 -lvl 0 -x -250 -y 330 -defaultsOSRD
+preplace port vin0_01_0_0 -pg 1 -lvl 0 -x -250 -y 350 -defaultsOSRD
+preplace port vin0_23_0_0 -pg 1 -lvl 0 -x -250 -y 370 -defaultsOSRD
+preplace port vin1_01_0_0 -pg 1 -lvl 0 -x -250 -y 390 -defaultsOSRD
+preplace port vin1_23_0_0 -pg 1 -lvl 0 -x -250 -y 410 -defaultsOSRD
+preplace port vin2_01_0_0 -pg 1 -lvl 0 -x -250 -y 430 -defaultsOSRD
+preplace port vin2_23_0_0 -pg 1 -lvl 0 -x -250 -y 450 -defaultsOSRD
+preplace port vin3_01_0_0 -pg 1 -lvl 0 -x -250 -y 470 -defaultsOSRD
+preplace port vin3_23_0_0 -pg 1 -lvl 0 -x -250 -y 490 -defaultsOSRD
+preplace port vout00_0_0 -pg 1 -lvl 2 -x 320 -y 480 -defaultsOSRD
+preplace port vout02_0_0 -pg 1 -lvl 2 -x 320 -y 500 -defaultsOSRD
+preplace port vout10_0_0 -pg 1 -lvl 2 -x 320 -y 520 -defaultsOSRD
+preplace port vout12_0_0 -pg 1 -lvl 2 -x 320 -y 540 -defaultsOSRD
+preplace port vout20_0_0 -pg 1 -lvl 2 -x 320 -y 560 -defaultsOSRD
+preplace port vout22_0_0 -pg 1 -lvl 2 -x 320 -y 580 -defaultsOSRD
+preplace port vout30_0_0 -pg 1 -lvl 2 -x 320 -y 600 -defaultsOSRD
+preplace port vout32_0_0 -pg 1 -lvl 2 -x 320 -y 620 -defaultsOSRD
+preplace port sysref_in_0_0 -pg 1 -lvl 0 -x -250 -y 510 -defaultsOSRD
+preplace port port-id_clk_100m -pg 1 -lvl 0 -x -250 -y 530 -defaultsOSRD
+preplace port port-id_s_axi_aresetn -pg 1 -lvl 0 -x -250 -y 550 -defaultsOSRD
+preplace port port-id_irq -pg 1 -lvl 2 -x 320 -y 800 -defaultsOSRD
+preplace port port-id_user_sysref_adc_0_0 -pg 1 -lvl 0 -x -250 -y 570 -defaultsOSRD
+preplace port port-id_user_sysref_dac_0_0 -pg 1 -lvl 0 -x -250 -y 590 -defaultsOSRD
+preplace port port-id_s3_axis_aresetn -pg 1 -lvl 0 -x -250 -y 610 -defaultsOSRD
+preplace port port-id_clk_300m -pg 1 -lvl 0 -x -250 -y 630 -defaultsOSRD
+preplace inst usp_rf_data_converter_0 -pg 1 -lvl 1 -x 160 -y 480 -defaultsOSRD
+preplace netloc ADDA_s_axi_aresetn 1 0 1 NJ 550
+preplace netloc Net1 1 0 1 -220 610n
+preplace netloc clk_100m 1 0 1 NJ 530
+preplace netloc clk_300m 1 0 1 -230 630n
+preplace netloc usp_rf_data_converter_0_irq 1 1 1 NJ 800
+preplace netloc ADDA_m00_axis_0 1 1 1 NJ 160
+preplace netloc ADDA_m01_axis_0 1 1 1 NJ 180
+preplace netloc ADDA_m02_axis_0 1 1 1 NJ 200
+preplace netloc ADDA_m03_axis_0 1 1 1 NJ 220
+preplace netloc ADDA_m10_axis_0 1 1 1 NJ 240
+preplace netloc ADDA_m11_axis_0 1 1 1 NJ 260
+preplace netloc ADDA_m12_axis_0 1 1 1 NJ 280
+preplace netloc ADDA_m13_axis_0 1 1 1 NJ 300
+preplace netloc ADDA_m20_axis_0 1 1 1 NJ 320
+preplace netloc ADDA_m21_axis_0 1 1 1 NJ 340
+preplace netloc ADDA_m22_axis_0 1 1 1 NJ 360
+preplace netloc ADDA_m23_axis_0 1 1 1 NJ 380
+preplace netloc ADDA_m30_axis_0 1 1 1 NJ 400
+preplace netloc ADDA_m31_axis_0 1 1 1 NJ 420
+preplace netloc ADDA_m32_axis_0 1 1 1 NJ 440
+preplace netloc ADDA_m33_axis_0 1 1 1 NJ 460
+preplace netloc ADDA_vout00_0 1 1 1 NJ 480
+preplace netloc ADDA_vout02_0 1 1 1 NJ 500
+preplace netloc ADDA_vout10_0 1 1 1 NJ 520
+preplace netloc ADDA_vout12_0 1 1 1 NJ 540
+preplace netloc ADDA_vout20_0 1 1 1 NJ 560
+preplace netloc ADDA_vout22_0 1 1 1 NJ 580
+preplace netloc ADDA_vout30_0 1 1 1 NJ 600
+preplace netloc ADDA_vout32_0 1 1 1 NJ 620
+preplace netloc adc0_clk_0_0_1 1 0 1 NJ 230
+preplace netloc adc1_clk_0_0_1 1 0 1 NJ 250
+preplace netloc adc2_clk_0_0_1 1 0 1 NJ 270
+preplace netloc adc3_clk_0_0_1 1 0 1 NJ 290
+preplace netloc axi_interconnect_0_M05_AXI 1 0 1 NJ 50
+preplace netloc dac0_clk_0_0_1 1 0 1 NJ 310
+preplace netloc dac2_clk_0_0_1 1 0 1 NJ 330
+preplace netloc s00_axis_0_0_1 1 0 1 NJ 70
+preplace netloc s02_axis_0_0_1 1 0 1 NJ 90
+preplace netloc s10_axis_0_0_1 1 0 1 NJ 110
+preplace netloc s12_axis_0_0_1 1 0 1 NJ 130
+preplace netloc s20_axis_0_0_1 1 0 1 NJ 150
+preplace netloc s22_axis_0_0_1 1 0 1 NJ 170
+preplace netloc s30_axis_0_0_1 1 0 1 NJ 190
+preplace netloc s32_axis_0_0_1 1 0 1 NJ 210
+preplace netloc sysref_in_0_0_1 1 0 1 NJ 510
+preplace netloc vin0_01_0_0_1 1 0 1 NJ 350
+preplace netloc vin0_23_0_0_1 1 0 1 NJ 370
+preplace netloc vin1_01_0_0_1 1 0 1 NJ 390
+preplace netloc vin1_23_0_0_1 1 0 1 NJ 410
+preplace netloc vin2_01_0_0_1 1 0 1 NJ 430
+preplace netloc vin2_23_0_0_1 1 0 1 NJ 450
+preplace netloc vin3_01_0_0_1 1 0 1 NJ 470
+preplace netloc vin3_23_0_0_1 1 0 1 NJ 490
+levelinfo -pg 1 -250 160 320
+pagesize -pg 1 -db -bbox -sgen -440 -10 460 970
+"
+}
+0

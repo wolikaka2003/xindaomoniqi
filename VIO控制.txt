@@ -1,0 +1,8 @@
+i_userdata_sel2[0] =1 DA1选AD1的数据 alc_indata[0]
+i_userdata_sel2[0] =3 DA1选AD3的数据 alc_indata[0]
+
+i_userdata_sel2[1] =3 DA2选AD3的数据 alc_indata[1]
+
+vio_ADDA_SEL[1]= 6 DA1输出直通
+
+ila_adc_data inst_ila_dac0_1_data看dac输出

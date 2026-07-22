@@ -1,0 +1,231 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_Layers":"/AXI_Lite_Decode_0_local_clk:true|/axi_c2c_selio_rx_clk_in_0_1:true|/axi_dma_0_mm2s_introut:true|/rst_200m_1:true|/clk_200m_1:true|/axi_dma_0_s2mm_introut:true|/proc_sys_reset_50m_peripheral_aresetn:true|/axi_chip2chip_0_axi_c2c_selio_tx_clk_out:true|/AXI_Lite_Decode_0_local_rst:true|/axi_gpio_0_ip2intc_irpt:true|/zynq_ultra_ps_e_0_pl_resetn0:true|/zynq_ultra_ps_e_0_pl_clk0:true|/proc_sys_reset_200m_peripheral_aresetn:true|",
+   "Default View_ScaleFactor":"1.01532",
+   "Default View_TopLeft":"2970,731",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeInterrupt":"true",
+   "Display-PortTypeOthers":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Interfaces View_Layers":"/AXI_Lite_Decode_0_local_clk:false|/axi_c2c_selio_rx_clk_in_0_1:false|/axi_dma_0_mm2s_introut:false|/rst_200m_1:false|/clk_200m_1:false|/axi_dma_0_s2mm_introut:false|/proc_sys_reset_50m_peripheral_aresetn:false|/axi_chip2chip_0_axi_c2c_selio_tx_clk_out:false|/AXI_Lite_Decode_0_local_rst:false|/axi_gpio_0_ip2intc_irpt:false|/zynq_ultra_ps_e_0_pl_resetn0:false|/zynq_ultra_ps_e_0_pl_clk0:false|/proc_sys_reset_200m_peripheral_aresetn:false|",
+   "Interfaces View_ScaleFactor":"0.736272",
+   "Interfaces View_TopLeft":"-254,-443",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port dma_read -pg 1 -lvl 9 -x 5650 -y 1250 -defaultsOSRD
+preplace port dma_write -pg 1 -lvl 0 -x -400 -y 1230 -defaultsOSRD
+preplace port adc0_clk_0_0 -pg 1 -lvl 0 -x -400 -y 1500 -defaultsOSRD
+preplace port adc1_clk_0_0 -pg 1 -lvl 0 -x -400 -y 1530 -defaultsOSRD
+preplace port adc2_clk_0_0 -pg 1 -lvl 0 -x -400 -y 1170 -defaultsOSRD
+preplace port adc3_clk_0_0 -pg 1 -lvl 0 -x -400 -y 1590 -defaultsOSRD
+preplace port dac0_clk_0_0 -pg 1 -lvl 0 -x -400 -y 1620 -defaultsOSRD
+preplace port dac2_clk_0_0 -pg 1 -lvl 0 -x -400 -y 1650 -defaultsOSRD
+preplace port m00_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1280 -defaultsOSRD
+preplace port m01_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1310 -defaultsOSRD
+preplace port m02_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1340 -defaultsOSRD
+preplace port m03_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1370 -defaultsOSRD
+preplace port m10_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1400 -defaultsOSRD
+preplace port m11_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1430 -defaultsOSRD
+preplace port m12_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1460 -defaultsOSRD
+preplace port m13_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1490 -defaultsOSRD
+preplace port m20_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1520 -defaultsOSRD
+preplace port m21_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1550 -defaultsOSRD
+preplace port m22_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1580 -defaultsOSRD
+preplace port m23_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1610 -defaultsOSRD
+preplace port m30_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1640 -defaultsOSRD
+preplace port m31_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1670 -defaultsOSRD
+preplace port m32_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1700 -defaultsOSRD
+preplace port m33_axis_0_0 -pg 1 -lvl 9 -x 5650 -y 1730 -defaultsOSRD
+preplace port s00_axis_0_0 -pg 1 -lvl 0 -x -400 -y 1260 -defaultsOSRD
+preplace port s02_axis_0_0 -pg 1 -lvl 0 -x -400 -y 1290 -defaultsOSRD
+preplace port s10_axis_0_0 -pg 1 -lvl 0 -x -400 -y 1320 -defaultsOSRD
+preplace port s12_axis_0_0 -pg 1 -lvl 0 -x -400 -y 1350 -defaultsOSRD
+preplace port s20_axis_0_0 -pg 1 -lvl 0 -x -400 -y 1380 -defaultsOSRD
+preplace port s22_axis_0_0 -pg 1 -lvl 0 -x -400 -y 1410 -defaultsOSRD
+preplace port s30_axis_0_0 -pg 1 -lvl 0 -x -400 -y 1440 -defaultsOSRD
+preplace port s32_axis_0_0 -pg 1 -lvl 0 -x -400 -y 1470 -defaultsOSRD
+preplace port sysref_in_0_0 -pg 1 -lvl 0 -x -400 -y 1920 -defaultsOSRD
+preplace port vin0_01_0_0 -pg 1 -lvl 0 -x -400 -y 1680 -defaultsOSRD
+preplace port vin0_23_0_0 -pg 1 -lvl 0 -x -400 -y 1710 -defaultsOSRD
+preplace port vin1_01_0_0 -pg 1 -lvl 0 -x -400 -y 1740 -defaultsOSRD
+preplace port vin1_23_0_0 -pg 1 -lvl 0 -x -400 -y 1770 -defaultsOSRD
+preplace port vin2_01_0_0 -pg 1 -lvl 0 -x -400 -y 1800 -defaultsOSRD
+preplace port vin2_23_0_0 -pg 1 -lvl 0 -x -400 -y 1830 -defaultsOSRD
+preplace port vin3_01_0_0 -pg 1 -lvl 0 -x -400 -y 1860 -defaultsOSRD
+preplace port vin3_23_0_0 -pg 1 -lvl 0 -x -400 -y 1890 -defaultsOSRD
+preplace port vout00_0_0 -pg 1 -lvl 9 -x 5650 -y 1760 -defaultsOSRD
+preplace port vout02_0_0 -pg 1 -lvl 9 -x 5650 -y 1790 -defaultsOSRD
+preplace port vout10_0_0 -pg 1 -lvl 9 -x 5650 -y 1820 -defaultsOSRD
+preplace port vout12_0_0 -pg 1 -lvl 9 -x 5650 -y 1850 -defaultsOSRD
+preplace port vout20_0_0 -pg 1 -lvl 9 -x 5650 -y 1880 -defaultsOSRD
+preplace port vout22_0_0 -pg 1 -lvl 9 -x 5650 -y 1910 -defaultsOSRD
+preplace port vout30_0_0 -pg 1 -lvl 9 -x 5650 -y 1940 -defaultsOSRD
+preplace port vout32_0_0 -pg 1 -lvl 9 -x 5650 -y 1970 -defaultsOSRD
+preplace port port-id_clk_200m -pg 1 -lvl 0 -x -400 -y 1200 -defaultsOSRD
+preplace port port-id_rst_200m -pg 1 -lvl 0 -x -400 -y 590 -defaultsOSRD
+preplace port port-id_clk_100m -pg 1 -lvl 0 -x -400 -y 560 -defaultsOSRD
+preplace port port-id_rst_100m -pg 1 -lvl 0 -x -400 -y 670 -defaultsOSRD
+preplace port port-id_clk_300m -pg 1 -lvl 0 -x -400 -y 730 -defaultsOSRD
+preplace port port-id_rst_300m -pg 1 -lvl 0 -x -400 -y 640 -defaultsOSRD
+preplace port port-id_clk_50m -pg 1 -lvl 0 -x -400 -y 530 -defaultsOSRD
+preplace port port-id_rst_50m -pg 1 -lvl 0 -x -400 -y 700 -defaultsOSRD
+preplace port port-id_TCK_0 -pg 1 -lvl 9 -x 5650 -y 720 -defaultsOSRD
+preplace port port-id_TDI_0 -pg 1 -lvl 9 -x 5650 -y 780 -defaultsOSRD
+preplace port port-id_TMS_0 -pg 1 -lvl 9 -x 5650 -y 750 -defaultsOSRD
+preplace port port-id_axi_c2c_link_status_out_vu9p0 -pg 1 -lvl 9 -x 5650 -y 1160 -defaultsOSRD
+preplace port port-id_axi_c2c_link_status_out_vu9p1 -pg 1 -lvl 9 -x 5650 -y 960 -defaultsOSRD
+preplace port port-id_TDO_0 -pg 1 -lvl 0 -x -400 -y 1040 -defaultsOSRD
+preplace port port-id_user_sysref_adc_0_0 -pg 1 -lvl 0 -x -400 -y 1970 -defaultsOSRD
+preplace port port-id_user_sysref_dac_0_0 -pg 1 -lvl 0 -x -400 -y 2000 -defaultsOSRD
+preplace port port-id_local_clk_vu9p -pg 1 -lvl 9 -x 5650 -y 360 -defaultsOSRD
+preplace port port-id_local_rden_vu9p -pg 1 -lvl 9 -x 5650 -y 510 -defaultsOSRD
+preplace port port-id_local_rst_vu9p -pg 1 -lvl 9 -x 5650 -y 330 -defaultsOSRD
+preplace port port-id_local_wren_vu9p -pg 1 -lvl 9 -x 5650 -y 570 -defaultsOSRD
+preplace port port-id_axi_c2c_selio_rx_clk_in_vu9p0 -pg 1 -lvl 0 -x -400 -y 1140 -defaultsOSRD
+preplace port port-id_axi_c2c_selio_tx_clk_out_vu9p0 -pg 1 -lvl 9 -x 5650 -y 1220 -defaultsOSRD
+preplace port port-id_axi_c2c_selio_rx_clk_in_vu9p1 -pg 1 -lvl 0 -x -400 -y 1070 -defaultsOSRD
+preplace port port-id_axi_c2c_selio_tx_clk_out_vu9p1 -pg 1 -lvl 9 -x 5650 -y 990 -defaultsOSRD
+preplace portBus axi_c2c_selio_rx_data_in_vu9p0 -pg 1 -lvl 0 -x -400 -y 1100 -defaultsOSRD
+preplace portBus axi_c2c_selio_rx_data_in_vu9p1 -pg 1 -lvl 0 -x -400 -y 300 -defaultsOSRD
+preplace portBus axi_c2c_selio_tx_data_out_vu9p1 -pg 1 -lvl 9 -x 5650 -y 930 -defaultsOSRD
+preplace portBus axi_c2c_selio_tx_data_out_vu9p0 -pg 1 -lvl 9 -x 5650 -y 1190 -defaultsOSRD
+preplace portBus local_rddat_vu9p -pg 1 -lvl 0 -x -400 -y 330 -defaultsOSRD
+preplace portBus local_rdvad_vu9p -pg 1 -lvl 0 -x -400 -y 360 -defaultsOSRD
+preplace portBus local_rdadd_vu9p -pg 1 -lvl 9 -x 5650 -y 540 -defaultsOSRD
+preplace portBus local_rdcs_vu9p -pg 1 -lvl 9 -x 5650 -y 480 -defaultsOSRD
+preplace portBus local_wradd_vu9p -pg 1 -lvl 9 -x 5650 -y 420 -defaultsOSRD
+preplace portBus local_wrcs_vu9p -pg 1 -lvl 9 -x 5650 -y 390 -defaultsOSRD
+preplace portBus local_wrdat_vu9p -pg 1 -lvl 9 -x 5650 -y 450 -defaultsOSRD
+preplace inst dma_loop -pg 1 -lvl 2 -x 990 -y 630 -defaultsOSRD
+preplace inst c2c_vu9p0 -pg 1 -lvl 5 -x 3486 -y 1290 -defaultsOSRD
+preplace inst c2c_vu9p1 -pg 1 -lvl 5 -x 3486 -y 1080 -defaultsOSRD
+preplace inst dma_interface -pg 1 -lvl 2 -x 990 -y 1350 -defaultsOSRD
+preplace inst rf_converter -pg 1 -lvl 5 -x 3486 -y 1970 -defaultsOSRD
+preplace inst reset_logic -pg 1 -lvl 1 -x 240 -y 660 -defaultsOSRD
+preplace inst axi_interconnect_HPM -pg 1 -lvl 3 -x 1800 -y 660 -defaultsOSRD
+preplace inst ila_localbus -pg 1 -lvl 7 -x 4467 -y 130 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 8 -x 5320 -y 1290 -defaultsOSRD
+preplace inst ila_axi_hpm0_fpd -pg 1 -lvl 4 -x 2620 -y 2680 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 2 -x 990 -y 950 -defaultsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 3 -x 1800 -y 2610 -defaultsOSRD
+preplace inst AXI_Lite_Decode_0 -pg 1 -lvl 5 -x 3486 -y 640 -defaultsOSRD
+preplace inst axi_jtag_1 -pg 1 -lvl 6 -x 3920 -y 910 -defaultsOSRD
+preplace netloc ADDA_s_axi_aresetn 1 1 4 460 720 1140J 330 N 330 2920
+preplace netloc Net1 1 1 4 410 270 N 270 NJ 270 2930
+preplace netloc TDO_0_1 1 0 6 NJ 1040 460 1070 1180J 980 NJ 980 2940 940 N
+preplace netloc axi_c2c_selio_rx_clk_in_0_1 1 0 5 NJ 1140 N 1140 NJ 1140 NJ 1140 3030
+preplace netloc axi_c2c_selio_rx_clk_in_vu9p1 1 0 5 NJ 1070 410 1130 NJ 1130 NJ 1130 3070
+preplace netloc axi_c2c_selio_rx_data_in_0_1 1 0 5 NJ 1100 390 1110 NJ 1110 NJ 1110 3040
+preplace netloc axi_c2c_selio_rx_data_in_0_2 1 0 5 NJ 300 400 280 NJ 280 NJ 280 3140
+preplace netloc axi_chip2chip_vu9p1_axi_c2c_selio_tx_data_out 1 5 4 NJ 1070 4080 930 N 930 N
+preplace netloc axi_dma_0_mm2s_introut 1 1 2 540 730 1130
+preplace netloc axi_dma_0_s2mm_introut 1 1 2 550 740 1120
+preplace netloc axi_dma_1_mm2s_introut 1 1 2 540 1120 1130
+preplace netloc axi_dma_1_s2mm_introut 1 1 2 550 1150 1120
+preplace netloc axi_gpio_0_ip2intc_irpt 1 1 5 520 1090 NJ 1090 NJ 1090 2970 950 3780
+preplace netloc axi_gpio_vu9p1_ip2intc_irpt 1 1 5 530 1080 NJ 1080 NJ 1080 2980 960 3760
+preplace netloc c2c_vu9p0_axi_c2c_link_status_out_vu9p0 1 5 4 NJ 1250 N 1250 4560 1180 5430
+preplace netloc c2c_vu9p0_axi_c2c_s2m_intr_out 1 5 3 3780J 1760 N 1760 4620
+preplace netloc c2c_vu9p0_axi_c2c_selio_tx_clk_out_0 1 5 4 3790J 1740 N 1740 4600 1220 N
+preplace netloc c2c_vu9p0_axi_c2c_selio_tx_data_out_vu9p0 1 5 4 NJ 1290 N 1290 4580 1200 5430
+preplace netloc c2c_vu9p1_axi_c2c_link_status_out_vu9p1 1 5 4 NJ 1090 4100 960 N 960 N
+preplace netloc c2c_vu9p1_axi_c2c_selio_tx_clk_out_0 1 5 4 3800J 1060 4090 990 N 990 N
+preplace netloc clk_100m 1 0 5 -340 530 N 530 1200J 250 N 250 2990
+preplace netloc clk_200m_1 1 0 8 -350 780 490 820 1150 1100 N 1100 3050 1610 3770 1750 N 1750 4610
+preplace netloc clk_300m 1 0 5 -370 310 N 310 NJ 310 NJ 310 2900
+preplace netloc clk_50m 1 0 6 -350 520 440 520 1190 1160 2140 1160 2960 900 N
+preplace netloc local_rddat_0_1 1 0 7 -380J 290 390 260 NJ 260 NJ 260 3160 190 N 190 N
+preplace netloc local_rdvad_0_1 1 0 7 NJ 360 440 320 NJ 320 NJ 320 3170 210 N 210 N
+preplace netloc proc_sys_reset_200m_peripheral_aresetn 1 1 4 450 760 1220J 990 N 990 3060
+preplace netloc proc_sys_reset_50m_peripheral_aresetn 1 1 5 480 750 1210J 340 2130 690 3160 890 3770
+preplace netloc rst_100m 1 0 1 -380J 670n
+preplace netloc rst_200m_1 1 0 1 -360J 590n
+preplace netloc rst_300m 1 0 1 -350J 640n
+preplace netloc rst_50m_1 1 0 1 -350J 700n
+preplace netloc user_sysref_adc_0_0 1 0 5 NJ 1970 N 1970 NJ 1970 NJ 1970 2730
+preplace netloc user_sysref_dac_0_0 1 0 5 NJ 2000 N 2000 NJ 2000 NJ 2000 2720
+preplace netloc usp_rf_data_converter_0_irq 1 1 5 510 1620 NJ 1620 NJ 1620 N 1620 3740
+preplace netloc xlconcat_0_dout 1 2 1 1140 950n
+preplace netloc AXI_Lite_Decode_0_local_rden 1 5 4 3770 670 4080 510 NJ 510 NJ
+preplace netloc AXI_Lite_Decode_0_local_rdcs 1 5 4 3760 660 4070 480 NJ 480 NJ
+preplace netloc AXI_Lite_Decode_0_local_wrdat 1 5 4 3740 650 4060 450 NJ 450 NJ
+preplace netloc AXI_Lite_Decode_0_local_wradd 1 5 4 NJ 640 4050 420 NJ 420 N
+preplace netloc AXI_Lite_Decode_0_local_wren 1 5 4 3790 690 4100 570 NJ 570 NJ
+preplace netloc AXI_Lite_Decode_0_local_wrcs 1 5 4 N 600 4040 390 NJ 390 NJ
+preplace netloc AXI_Lite_Decode_0_local_clk 1 5 4 N 580 4020 360 N 360 N
+preplace netloc AXI_Lite_Decode_0_local_rdadd 1 5 4 3780 680 4090 540 NJ 540 NJ
+preplace netloc AXI_Lite_Decode_0_local_rst 1 5 4 N 560 4030 330 NJ 330 NJ
+preplace netloc axi_jtag_1_TDI 1 6 3 4070 780 N 780 N
+preplace netloc axi_jtag_1_TMS 1 6 3 4050 750 N 750 N
+preplace netloc axi_jtag_1_TCK 1 6 3 4030 720 N 720 NJ
+preplace netloc S_AXIS_0_1 1 0 2 -370J 1380 390
+preplace netloc S_AXI_0_1 1 3 2 N 740 3090
+preplace netloc S_AXI_0_2 1 3 2 N 760 3080
+preplace netloc adc0_clk_0_0_0_1 1 0 5 NJ 1500 480 1640 NJ 1640 NJ 1640 2880
+preplace netloc adc1_clk_0_0_0_1 1 0 5 NJ 1530 460 1650 NJ 1650 NJ 1650 2870
+preplace netloc adc2_clk_0_0_0_1 1 0 5 NJ 1170 N 1170 NJ 1170 NJ 1170 2950
+preplace netloc adc3_clk_0_0_0_1 1 0 5 NJ 1590 440 1660 NJ 1660 NJ 1660 2860
+preplace netloc axi_interconnect_0_M01_AXI 1 1 3 550 290 NJ 290 2120J
+preplace netloc axi_interconnect_0_M03_AXI 1 3 2 N 620 3110
+preplace netloc axi_interconnect_0_M04_AXI 1 3 2 N 640 3100
+preplace netloc axi_interconnect_0_M05_AXI 1 3 2 N 660 2850
+preplace netloc axi_interconnect_0_M06_AXI 1 3 2 N 680 3130
+preplace netloc axi_interconnect_0_M07_AXI 1 3 2 N 700 3120
+preplace netloc axi_interconnect_0_M08_AXI 1 1 3 500 300 NJ 300 2110J
+preplace netloc axis_data_fifo_2_M_AXIS 1 2 7 N 1340 N 1340 3000 1400 3800 1280 N 1280 4570 1190 5420
+preplace netloc dac0_clk_0_0_0_1 1 0 5 NJ 1620 420 1670 NJ 1670 NJ 1670 2840
+preplace netloc dac2_clk_0_0_0_1 1 0 5 NJ 1650 400 1680 NJ 1680 NJ 1680 2830
+preplace netloc rf_converter_m00_axis_0_0 1 5 4 NJ 1730 N 1730 4590 1210 5410
+preplace netloc rf_converter_m01_axis_0_0 1 5 4 3760J 1790 N 1790 N 1790 5420
+preplace netloc rf_converter_m02_axis_0_0 1 5 4 NJ 1770 N 1770 N 1770 5410
+preplace netloc rf_converter_m03_axis_0_0 1 5 4 3750J 1780 N 1780 N 1780 5430
+preplace netloc rf_converter_m10_axis_0_0 1 5 4 NJ 1810 N 1810 N 1810 5440
+preplace netloc rf_converter_m11_axis_0_0 1 5 4 NJ 1830 N 1830 N 1830 5450
+preplace netloc rf_converter_m12_axis_0_0 1 5 4 NJ 1850 N 1850 N 1850 5460
+preplace netloc rf_converter_m13_axis_0_0 1 5 4 NJ 1870 N 1870 N 1870 5470
+preplace netloc rf_converter_m20_axis_0_0 1 5 4 NJ 1890 N 1890 N 1890 5480
+preplace netloc rf_converter_m21_axis_0_0 1 5 4 NJ 1910 N 1910 N 1910 5490
+preplace netloc rf_converter_m22_axis_0_0 1 5 4 NJ 1930 N 1930 N 1930 5500
+preplace netloc rf_converter_m23_axis_0_0 1 5 4 NJ 1950 N 1950 N 1950 5510
+preplace netloc rf_converter_m30_axis_0_0 1 5 4 NJ 1970 N 1970 N 1970 5520
+preplace netloc rf_converter_m31_axis_0_0 1 5 4 NJ 1990 N 1990 N 1990 5530
+preplace netloc rf_converter_m32_axis_0_0 1 5 4 NJ 2010 N 2010 N 2010 5540
+preplace netloc rf_converter_m33_axis_0_0 1 5 4 NJ 2030 N 2030 N 2030 5550
+preplace netloc rf_converter_vout00_0_0 1 5 4 NJ 2050 N 2050 N 2050 5560
+preplace netloc rf_converter_vout02_0_0 1 5 4 NJ 2070 N 2070 N 2070 5570
+preplace netloc rf_converter_vout10_0_0 1 5 4 NJ 2090 N 2090 N 2090 5580
+preplace netloc rf_converter_vout12_0_0 1 5 4 NJ 2110 N 2110 N 2110 5590
+preplace netloc rf_converter_vout20_0_0 1 5 4 NJ 2130 N 2130 N 2130 5600
+preplace netloc rf_converter_vout22_0_0 1 5 4 NJ 2150 N 2150 N 2150 5610
+preplace netloc rf_converter_vout30_0_0 1 5 4 NJ 2170 N 2170 N 2170 5620
+preplace netloc rf_converter_vout32_0_0 1 5 4 NJ 2190 N 2190 N 2190 5630
+preplace netloc s00_axis_0_0_0_1 1 0 5 NJ 1260 400 1190 NJ 1190 NJ 1190 3020
+preplace netloc s02_axis_0_0_0_1 1 0 5 NJ 1290 410 1200 NJ 1200 NJ 1200 3010
+preplace netloc s10_axis_0_0_0_1 1 0 5 NJ 1320 420 1210 NJ 1210 NJ 1210 2970
+preplace netloc s12_axis_0_0_0_1 1 0 5 NJ 1350 430 1220 NJ 1220 NJ 1220 2960
+preplace netloc s20_axis_0_0_0_1 1 0 5 -380J 1360 460 1230 NJ 1230 NJ 1230 2940
+preplace netloc s22_axis_0_0_0_1 1 0 5 -350J 1250 390 1180 NJ 1180 NJ 1180 2980
+preplace netloc s30_axis_0_0_0_1 1 0 5 -340J 1370 470 1240 NJ 1240 NJ 1240 2910
+preplace netloc s32_axis_0_0_0_1 1 0 5 NJ 1470 490 1630 NJ 1630 NJ 1630 2890
+preplace netloc sysref_in_0_0_0_1 1 0 5 NJ 1920 N 1920 NJ 1920 NJ 1920 2740
+preplace netloc vin0_01_0_0_0_1 1 0 5 NJ 1680 390 1690 NJ 1690 NJ 1690 2820
+preplace netloc vin0_23_0_0_0_1 1 0 5 NJ 1710 N 1710 NJ 1710 NJ 1710 2810
+preplace netloc vin1_01_0_0_0_1 1 0 5 NJ 1740 N 1740 NJ 1740 NJ 1740 2800
+preplace netloc vin1_23_0_0_0_1 1 0 5 NJ 1770 N 1770 NJ 1770 NJ 1770 2790
+preplace netloc vin2_01_0_0_0_1 1 0 5 NJ 1800 N 1800 NJ 1800 NJ 1800 2780
+preplace netloc vin2_23_0_0_0_1 1 0 5 NJ 1830 N 1830 NJ 1830 NJ 1830 2770
+preplace netloc vin3_01_0_0_0_1 1 0 5 NJ 1860 N 1860 NJ 1860 NJ 1860 2760
+preplace netloc vin3_23_0_0_0_1 1 0 5 NJ 1890 N 1890 NJ 1890 NJ 1890 2750
+preplace netloc dma_loop_M00_AXI 1 2 1 1170 610n
+preplace netloc dma_interface_M00_AXI 1 2 1 1160 1320n
+preplace netloc S00_AXI_1 1 2 2 1230 2720 2120
+preplace netloc axi_interconnect_HPM_M00_AXI 1 3 2 N 560 3150
+preplace netloc axi_interconnect_HPM_M02_AXI 1 3 3 2140 500 N 500 3800
+levelinfo -pg 1 -400 240 990 1800 2620 3486 3920 4467 5320 5650
+pagesize -pg 1 -db -bbox -sgen -690 -230 5950 4240
+"
+}
+{
+   "da_axi4_cnt":"3"
+}

@@ -1,0 +1,19 @@
+# Vivado-generated directories
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+
+# Generated implementation and incremental synthesis checkpoints
+*.dcp
+
+# Vivado session, recovery, and crash logs
+*.jou
+*.log
+*.str
+*.debug
+hs_err_pid*.log

@@ -1,0 +1,40 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.25",
+   "Default View_TopLeft":"-251,-154",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port dma_write -pg 1 -lvl 0 -x -30 -y 270 -defaultsOSRD
+preplace port M00_AXI -pg 1 -lvl 4 -x 980 -y 230 -defaultsOSRD
+preplace port S_AXI_LITE -pg 1 -lvl 0 -x -30 -y 210 -defaultsOSRD
+preplace port dma_read -pg 1 -lvl 4 -x 980 -y 80 -defaultsOSRD
+preplace port port-id_pl_rstn_200m -pg 1 -lvl 0 -x -30 -y 290 -defaultsOSRD
+preplace port port-id_clk_200m -pg 1 -lvl 0 -x -30 -y 310 -defaultsOSRD
+preplace port port-id_pl_clk_50m -pg 1 -lvl 0 -x -30 -y 380 -defaultsOSRD
+preplace port port-id_pl_rstn_50m -pg 1 -lvl 0 -x -30 -y 400 -defaultsOSRD
+preplace port port-id_mm2s_introut -pg 1 -lvl 4 -x 980 -y 320 -defaultsOSRD
+preplace port port-id_s2mm_introut -pg 1 -lvl 4 -x 980 -y 340 -defaultsOSRD
+preplace inst axis_data_fifo_1 -pg 1 -lvl 1 -x 140 -y 290 -defaultsOSRD
+preplace inst smartconnect_1 -pg 1 -lvl 3 -x 820 -y 230 -defaultsOSRD
+preplace inst axi_dma_1 -pg 1 -lvl 2 -x 470 -y 260 -defaultsOSRD
+preplace inst axis_data_fifo_2 -pg 1 -lvl 3 -x 820 -y 80 -defaultsOSRD
+preplace netloc axi_dma_1_mm2s_introut 1 2 2 670J 320 NJ
+preplace netloc axi_dma_1_s2mm_introut 1 2 2 650J 340 NJ
+preplace netloc clk_200m_1 1 0 3 20 180 290 140 670
+preplace netloc proc_sys_reset_200m_peripheral_aresetn 1 0 3 -10 130 NJ 130 660
+preplace netloc proc_sys_reset_50m_peripheral_aresetn 1 0 2 0J 190 260J
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 2 10J 200 270J
+preplace netloc S_AXIS_0_1 1 0 1 NJ 270
+preplace netloc axi_dma_1_M_AXIS_MM2S 1 2 1 650 60n
+preplace netloc axi_dma_1_M_AXI_MM2S 1 2 1 N 200
+preplace netloc axi_dma_1_M_AXI_S2MM 1 2 1 N 220
+preplace netloc axi_interconnect_0_M08_AXI 1 0 2 NJ 210 NJ
+preplace netloc axis_data_fifo_1_M_AXIS 1 1 1 280 230n
+preplace netloc axis_data_fifo_2_M_AXIS 1 3 1 NJ 80
+preplace netloc smartconnect_1_M00_AXI 1 3 1 NJ 230
+levelinfo -pg 1 -30 140 470 820 980
+pagesize -pg 1 -db -bbox -sgen -180 0 1130 680
+"
+}
+0

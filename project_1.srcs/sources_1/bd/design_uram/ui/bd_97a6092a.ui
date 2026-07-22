@@ -1,0 +1,17 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.25",
+   "Default View_TopLeft":"-417,-82",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port BRAM_PORTA_0 -pg 1 -lvl 0 -x 0 -y 60 -defaultsOSRD
+preplace port bp2 -pg 1 -lvl 0 -x 0 -y 280 -defaultsOSRD
+preplace inst uram_1 -pg 1 -lvl 1 -x 150 -y 170 -defaultsOSRD -resize 209 300
+preplace netloc BRAM_PORTA_0_1 1 0 1 NJ 60
+preplace netloc bp2_1 1 0 1 N 280
+levelinfo -pg 1 0 150 280
+pagesize -pg 1 -db -bbox -sgen -170 -20 280 340
+"
+}
+0

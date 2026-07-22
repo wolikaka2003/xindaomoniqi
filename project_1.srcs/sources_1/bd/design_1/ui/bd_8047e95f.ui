@@ -1,0 +1,40 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.5",
+   "Default View_TopLeft":"-171,-81",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port s_axi -pg 1 -lvl 0 -x -90 -y 60 -defaultsOSRD
+preplace port S_AXI1 -pg 1 -lvl 0 -x -90 -y 280 -defaultsOSRD
+preplace port S_AXI_0 -pg 1 -lvl 0 -x -90 -y -220 -defaultsOSRD
+preplace port port-id_clk_200m -pg 1 -lvl 0 -x -90 -y 90 -defaultsOSRD
+preplace port port-id_pl_rstn_200m -pg 1 -lvl 0 -x -90 -y 310 -defaultsOSRD
+preplace port port-id_axi_c2c_link_status_out_vu9p0 -pg 1 -lvl 3 -x 760 -y 140 -defaultsOSRD
+preplace port port-id_ip2intc_irpt -pg 1 -lvl 3 -x 760 -y 320 -defaultsOSRD
+preplace port port-id_axi_c2c_selio_rx_clk_in_0 -pg 1 -lvl 0 -x -90 -y 150 -defaultsOSRD
+preplace port port-id_axi_c2c_selio_tx_clk_out_0 -pg 1 -lvl 3 -x 760 -y 80 -defaultsOSRD
+preplace portBus axi_c2c_selio_rx_data_in_vu9p0 -pg 1 -lvl 0 -x -90 -y 180 -defaultsOSRD
+preplace portBus axi_c2c_selio_tx_data_out_vu9p0 -pg 1 -lvl 3 -x 760 -y 110 -defaultsOSRD
+preplace portBus axi_c2c_s2m_intr_out -pg 1 -lvl 3 -x 760 -y 50 -defaultsOSRD
+preplace inst axi_chip2chip_vu9p0 -pg 1 -lvl 2 -x 480 -y 120 -defaultsOSRD
+preplace inst axi_gpio_vu9p0_irq -pg 1 -lvl 2 -x 480 -y 300 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 1 -x 80 -y -200 -defaultsOSRD
+preplace netloc axi_c2c_selio_rx_clk_in_0_1 1 0 2 NJ 150 220
+preplace netloc axi_c2c_selio_rx_data_in_0_1 1 0 2 NJ 180 N
+preplace netloc axi_chip2chip_0_axi_c2c_link_status_out 1 2 1 720J 130n
+preplace netloc axi_chip2chip_0_axi_c2c_s2m_intr_out 1 2 1 730 50n
+preplace netloc axi_chip2chip_vu9p0_axi_c2c_selio_tx_clk_out 1 2 1 740J 80n
+preplace netloc axi_chip2chip_vu9p0_axi_c2c_selio_tx_data_out 1 2 1 NJ 110
+preplace netloc axi_gpio_0_gpio_io_o 1 1 1 240 -190n
+preplace netloc axi_gpio_0_ip2intc_irpt 1 2 1 NJ 320
+preplace netloc clk_200m_1 1 0 2 -70 80 250
+preplace netloc proc_sys_reset_200m_peripheral_aresetn 1 0 2 -60 100 230
+preplace netloc Conn1 1 0 1 N -220
+preplace netloc axi_interconnect_0_M03_AXI 1 0 2 NJ 60 N
+preplace netloc axi_interconnect_0_M04_AXI 1 0 2 NJ 280 N
+levelinfo -pg 1 -90 80 480 760
+pagesize -pg 1 -db -bbox -sgen -410 -280 1090 520
+"
+}
+0
